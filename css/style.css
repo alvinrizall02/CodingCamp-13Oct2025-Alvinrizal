@@ -1,0 +1,169 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0b152d;
+  color: #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.todo-container {
+  background: #182240;
+  padding: 30px;
+  border-radius: 18px;
+  width: 450px;
+  max-width: 90%;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5),
+              0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+h2 {
+  text-align: center;
+  color: #9abaff;
+  margin-bottom: 25px;
+  font-size: 1.8em;
+  letter-spacing: 1px;
+  text-shadow: 0 0 5px rgba(154, 186, 255, 0.3);
+}
+
+.input-section {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+input[type="text"], input[type="date"] {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #3a476b;
+  outline: none;
+  background: #121a36;
+  color: #e0e0e0;
+  font-size: 1em;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus, input[type="date"]:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 8px rgba(108, 99, 255, 0.5);
+  background: #151e3a;
+}
+
+button {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1em;
+  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+  background: #847aff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.4);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+button.danger {
+  background: #e74c3c;
+}
+
+button.danger:hover {
+  background: #c0392b;
+}
+
+/* === TABEL TO-DO LIST === */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: #1f2a4a;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 10px 14px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  color: #c4d0ff;
+  background: #202b4f;
+  border-bottom: 1px solid #333;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9em;
+}
+
+td {
+  color: #e0e0e0;
+  border-bottom: 1px solid #2b3558;
+}
+
+/* kolom terakhir (actions) */
+td:last-child {
+  align-items: center;
+  gap: 4px; /* jarak antar tombol */
+  padding: 8px 8px;
+}
+
+td:last-child button {
+  min-width: 70px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* hover efek pada baris */
+tr:hover td {
+  background: #26335c;
+  transition: background 0.3s ease;
+}
+
+/* baris terakhir tanpa border bawah */
+tr:last-child td {
+  border-bottom: none;
+}
+
+
+.empty {
+  text-align: center;
+  color: #8a99b8;
+  padding: 30px 0;
+  font-style: italic;
+  font-size: 1.1em;
+  background: #1f2a4a;
+  border-radius: 8px;
+}
+
+.action-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+#filterBtn {
+  background: #3b3f73;
+}
+
+#deleteAllBtn {
+  margin-left: auto; /* dorong ke kanan */
+}
